@@ -1,0 +1,50 @@
+
+:root{--bg:#f5f7fb;--ink:#152044;--mut:#56607d;--line:#d3d9e8;--acc:#2f4bd8;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f162e;--ink:#eef1fb;--mut:#a9b2cf;--line:#2b355a;--acc:#97a8ff;--on:#0f162e;color-scheme:dark}
+}
+
+:root[data-theme=dark]{--bg:#0f162e;--ink:#eef1fb;--mut:#a9b2cf;--line:#2b355a;--acc:#97a8ff;--on:#0f162e;color-scheme:dark}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif}
+
+.w{max-width:62rem;margin:auto;padding:0 1.4rem}
+a{color:var(--acc)}
+
+nav{display:flex;gap:1.4rem;flex-wrap:wrap;padding-top:1.2rem}
+nav a{text-decoration:none;font-weight:600}
+
+header{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center;padding-top:3rem;padding-bottom:4rem}
+
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+
+h1{font-size:clamp(3rem,10vw,6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:1rem}
+
+h2{font-size:1.9rem}
+h3{font-size:1.2rem}
+
+img{width:100%;max-width:20rem;aspect-ratio:4/5;object-fit:cover;justify-self:center;border-radius:12rem 12rem 1rem 1rem;box-shadow:.9rem .9rem 0 var(--acc);background:#fff}
+
+.b{display:inline-block;margin:1.6rem .6rem 0 0;padding:.7rem 1.3rem;border:2px solid var(--acc);border-radius:2rem;font-weight:600;text-decoration:none}
+.f{background:var(--acc);color:var(--on)}
+
+section{display:grid;grid-template-columns:14rem 1fr;gap:2rem;padding:3rem 0;border-top:1px solid var(--line)}
+
+article{margin-bottom:2rem}
+article p{margin-top:.3rem}
+.m{color:var(--mut)}
+
+dl{display:grid;grid-template-columns:9rem 1fr;gap:.8rem 1rem}
+dt{font-weight:600}
+
+ul{padding-left:1.1rem}
+
+@media(max-width:42rem){header,section{grid-template-columns:1fr;gap:1.5rem}
+img{order:-1;max-width:14rem}
+dl{grid-template-columns:1fr;gap:0}
+dd{margin-bottom:.9rem}
+}
+
